@@ -1,0 +1,83 @@
+
+> eshop-client@0.0.0 start
+> ng serve --host 127.0.0.1 --port 4200
+
+[33m>[39m Building...
+[32m√[39m Building...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m          [2m | [22m[1mRaw size[22m
+[32mchunk-CWIAFCJ2.js[39m  [2m | [22m[2m-[22m              [2m | [22m[36m34.99 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m           [2m | [22m[36m14.02 kB[39m[2m | [22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m         [2m | [22m [36m9.61 kB[39m[2m | [22m
+[32mchunk-HGKPD6U5.js[39m  [2m | [22m[2m-[22m              [2m | [22m [36m1.30 kB[39m[2m | [22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m      [2m | [22m[36m95 bytes[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m  [2m | [22m[1m60.03 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m          [2m | [22m[1mRaw size[22m
+[32mchunk-63N2KCN7.js[39m  [2m | [22m[2madmin-module[22m   [2m | [22m[36m82.42 kB[39m[2m | [22m
+[32mchunk-5J33XISY.js[39m  [2m | [22m[2mproduct-module[22m [2m | [22m[36m34.71 kB[39m[2m | [22m
+[32mchunk-GCCCNDYE.js[39m  [2m | [22m[2morder-module[22m   [2m | [22m[36m28.66 kB[39m[2m | [22m
+[32mchunk-KFDPFLL2.js[39m  [2m | [22m[2mauth-module[22m    [2m | [22m[36m23.11 kB[39m[2m | [22m
+[32mchunk-S36RRN2A.js[39m  [2m | [22m[2mcart-module[22m    [2m | [22m[36m17.57 kB[39m[2m | [22m
+[32mchunk-HIHQV675.js[39m  [2m | [22m[2mcategory-module[22m[2m | [22m[36m11.84 kB[39m[2m | [22m
+[32mchunk-N7IARXD4.js[39m  [2m | [22m[2m-[22m              [2m | [22m [36m1.49 kB[39m[2m | [22m
+
+Application bundle generation complete. [4.158 seconds] - 2026-05-05T06:56:42.500Z
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m4200[22m/[39m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m          [2m | [22m[1mRaw size[22m
+[32mchunk-RBZNAPA7.js[39m  [2m | [22m[2m-[22m              [2m | [22m[36m34.99 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m           [2m | [22m[36m14.02 kB[39m[2m | [22m
+[32mchunk-VPZGNTEJ.js[39m  [2m | [22m[2m-[22m              [2m | [22m [36m1.30 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m          [2m | [22m[1mRaw size[22m
+[32mchunk-JMTVXU6P.js[39m  [2m | [22m[2madmin-module[22m   [2m | [22m[36m82.42 kB[39m[2m | [22m
+[32mchunk-ZU5BD7K2.js[39m  [2m | [22m[2mproduct-module[22m [2m | [22m[36m34.71 kB[39m[2m | [22m
+[32mchunk-T7HAVHKN.js[39m  [2m | [22m[2morder-module[22m   [2m | [22m[36m28.66 kB[39m[2m | [22m
+[32mchunk-OO2T6QAV.js[39m  [2m | [22m[2mauth-module[22m    [2m | [22m[36m23.11 kB[39m[2m | [22m
+[32mchunk-JP5ND2ZF.js[39m  [2m | [22m[2mcart-module[22m    [2m | [22m[36m17.57 kB[39m[2m | [22m
+[32mchunk-HQO76VEP.js[39m  [2m | [22m[2mcategory-module[22m[2m | [22m[36m11.84 kB[39m[2m | [22m
+[32mchunk-3CBT4EHB.js[39m  [2m | [22m[2m-[22m              [2m | [22m [36m1.49 kB[39m[2m | [22m
+
+Application bundle generation complete. [2.013 seconds] - 2026-05-05T07:23:45.793Z
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.973 seconds] - 2026-05-05T07:36:33.722Z
+
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.199 seconds] - 2026-05-05T07:36:36.521Z
+
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.437 seconds] - 2026-05-05T07:37:39.122Z
+
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m          [2m | [22m[1mRaw size[22m
+[32mchunk-PCP6BYS4.js[39m  [2m | [22m[2m-[22m              [2m | [22m[36m34.99 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m           [2m | [22m[36m14.02 kB[39m[2m | [22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m         [2m | [22m [36m9.61 kB[39m[2m | [22m
+[32mchunk-UBXC4VQW.js[39m  [2m | [22m[2m-[22m              [2m | [22m [36m1.30 kB[39m[2m | [22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m      [2m | [22m[36m95 bytes[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m  [2m | [22m[1m60.03 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m          [2m | [22m[1mRaw size[22m
+[32mchunk-57B2YNK6.js[39m  [2m | [22m[2madmin-module[22m   [2m | [22m[36m82.42 kB[39m[2m | [22m
+[32mchunk-5LQCTSUC.js[39m  [2m | [22m[2mproduct-module[22m [2m | [22m[36m34.71 kB[39m[2m | [22m
+[32mchunk-JOPGEGKN.js[39m  [2m | [22m[2morder-module[22m   [2m | [22m[36m28.66 kB[39m[2m | [22m
+[32mchunk-OU4TOUH3.js[39m  [2m | [22m[2mauth-module[22m    [2m | [22m[36m23.12 kB[39m[2m | [22m
+[32mchunk-LVBXZJHO.js[39m  [2m | [22m[2mcart-module[22m    [2m | [22m[36m17.57 kB[39m[2m | [22m
+[32mchunk-Z7UTOLVT.js[39m  [2m | [22m[2mcategory-module[22m[2m | [22m[36m11.84 kB[39m[2m | [22m
+[32mchunk-GCD6DN24.js[39m  [2m | [22m[2m-[22m              [2m | [22m [36m1.49 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.895 seconds] - 2026-05-05T07:52:07.599Z
+
+Page reload sent to client(s).
